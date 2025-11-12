@@ -1,0 +1,154 @@
+/* Estilos generales */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Encabezado */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #111;
+  color: #fff;
+}
+header .logo {
+  display: flex;
+  align-items: center;
+}
+header .logo img {
+  height: 40px;
+  margin-right: 10px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Banner */
+.banner {
+  background: url("maquillaje\ aleja.webp") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+.banner .btn {
+  background-color: #c59d5f;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+/* Slider */
+.slider {
+  padding: 40px 20px;
+  text-align: center;
+  align-items: center;
+  margin: 0 auto;
+}
+.slide-container {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  text-align: center;
+  align-items: center;
+  margin: 0 auto;
+}
+.slide {
+  min-width: 200px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  text-align: center;
+  align-items: center;
+  margin: 0 auto;
+}
+.slide img {
+  width: 79px;
+  border-radius: 8px;
+}
+.btn {
+  display: inline-block;
+  background-color: #c59d5f;
+  color: #fff;
+  padding: 8px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* Ofertas */
+.ofertas {
+
+  background-color: #eee;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Contacto */
+.contacto {
+  padding: 40px 20px;
+  text-align: center;
+}
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 10px;
+}
+.contacto input, .contacto textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.contacto button {
+  background-color: #c59d5f;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .slide-container {
+    flex-direction: column;
+  }
+}
+.mi-video{
+display: block;
+max-width: 520px;
+width: 50%;
+height: 400px;
+margin: 0 auto;
+border-radius: 8px;
+box-shadow:0 6px 18px#c59d5f(0,0,0,0.15);
+}
